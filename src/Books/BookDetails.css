@@ -1,0 +1,17 @@
+.book-details {
+  display: grid;
+  grid-template-columns: 10ch 1fr;
+  gap: 1ch;
+  background-color: lightgray;
+  padding: 0.5rem;
+}
+
+li.book-details figure {
+  height: 6lh;
+}
+
+.book-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
